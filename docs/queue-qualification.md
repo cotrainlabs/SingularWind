@@ -12,3 +12,4 @@ The system responsibilities are partitioned into three distinct ownership domain
 ## Qualification note
 
 Approval checks are candidate-bound.
+Evidence freshness is rechecked before execution.
